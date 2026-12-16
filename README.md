@@ -6,7 +6,7 @@ Five independent, practical Azure projects designed to demonstrate infrastructur
 | --- | --- | --- | --- |
 | [01 Secure Linux VM](01-secure-linux-vm.md) | Repeatable compute/network deployment with Bicep | VM access and security configuration | Azure CLI, Bicep |
 | [02 Network Segmentation](02-Network-Segmentation-with-Bicep.md) | VNet/subnet/NSG design as code | Effective rules and connectivity troubleshooting | Azure CLI, Bicep, Network Watcher |
-| [03 VM Monitoring and Alerts](03-VM Monitoring-and-Alerting.md)| Log Analytics, DCR, AMA, alert rule deployment | Alert response and telemetry validation | Azure CLI, Bicep, KQL |
+| [03 VM Monitoring and Alerts](03-VM Monitoring-and-Alerting.md) | Log Analytics, DCR, AMA, alert rule deployment | Alert response and telemetry validation | Azure CLI, Bicep, KQL |
 | [04 VM Backup and Recovery](04-vm-backup-recovery/) | Vault deployment and protection workflow | Backup job verification and restore drill | Azure CLI, Bicep |
 | [05 Patch Operations](05-patch-operations/) | Repeatable patch assessment/install workflow | Change control, rollout, validation | Azure CLI, PowerShell, Update Manager |
 
